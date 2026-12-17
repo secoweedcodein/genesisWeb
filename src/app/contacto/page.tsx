@@ -41,8 +41,19 @@ export default function ContactoPage() {
               fabricación. Cuéntanos qué necesitas y te orientaremos sobre cómo abordarlo.
             </p>
 
-            <dl className="mt-9 grid gap-6 border-t border-navy-950/10 pt-7">
-              <div className="flex items-start gap-4">
+            <div className="mt-7 flex flex-wrap gap-3">
+              <a href={siteConfig.phonePrimaryHref} className="btn btn-dark">
+                <Phone size={15} aria-hidden="true" />
+                Llamar ahora
+              </a>
+              <a href={`mailto:${siteConfig.email}`} className="btn btn-outline-dark">
+                <Mail size={15} aria-hidden="true" />
+                Escribir correo
+              </a>
+            </div>
+
+            <dl className="mt-9 grid gap-2 border-t border-navy-950/10 pt-7">
+              <div className="-mx-3 flex items-start gap-4 px-3 py-3 transition-colors duration-200 hover:bg-white">
                 <MapPin size={19} className="mt-0.5 shrink-0 text-amber-600" aria-hidden="true" />
                 <div>
                   <dt className="font-mono text-[10px] uppercase tracking-[0.15em] text-steel-500">
@@ -55,7 +66,7 @@ export default function ContactoPage() {
                   </dd>
                 </div>
               </div>
-              <div className="flex items-start gap-4">
+              <div className="-mx-3 flex items-start gap-4 px-3 py-3 transition-colors duration-200 hover:bg-white">
                 <Phone size={19} className="mt-0.5 shrink-0 text-amber-600" aria-hidden="true" />
                 <div>
                   <dt className="font-mono text-[10px] uppercase tracking-[0.15em] text-steel-500">
@@ -71,7 +82,7 @@ export default function ContactoPage() {
                   </dd>
                 </div>
               </div>
-              <div className="flex items-start gap-4">
+              <div className="-mx-3 flex items-start gap-4 px-3 py-3 transition-colors duration-200 hover:bg-white">
                 <Mail size={19} className="mt-0.5 shrink-0 text-amber-600" aria-hidden="true" />
                 <div>
                   <dt className="font-mono text-[10px] uppercase tracking-[0.15em] text-steel-500">
@@ -87,7 +98,7 @@ export default function ContactoPage() {
                   </dd>
                 </div>
               </div>
-              <div className="flex items-start gap-4">
+              <div className="-mx-3 flex items-start gap-4 px-3 py-3 transition-colors duration-200 hover:bg-white">
                 <Clock size={19} className="mt-0.5 shrink-0 text-amber-600" aria-hidden="true" />
                 <div>
                   <dt className="font-mono text-[10px] uppercase tracking-[0.15em] text-steel-500">

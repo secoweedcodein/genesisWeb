@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, IBM_Plex_Mono, Inter } from "next/font/google";
 import type { ReactNode } from "react";
+import { ScrollProgress } from "@/components/scroll-progress";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { siteConfig } from "@/content/site";
@@ -141,6 +142,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="es-CL" className={`${inter.variable} ${barlow.variable} ${plexMono.variable}`}>
       <body>
+        <ScrollProgress />
         <a
           href="#contenido"
           className="fixed left-4 top-4 z-[100] -translate-y-24 bg-amber-500 px-4 py-3 font-mono text-[11px] font-medium uppercase tracking-[0.12em] text-navy-950 transition-transform focus:translate-y-0"

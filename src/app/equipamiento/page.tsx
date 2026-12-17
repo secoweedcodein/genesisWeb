@@ -4,6 +4,8 @@ import { CtaBand } from "@/components/cta-band";
 import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
+import { StaggerGroup, StaggerItem } from "@/components/stagger-group";
+import { TechGridAnimated } from "@/components/tech-grid-animated";
 import { equipmentGroups, facilities } from "@/content/site";
 import { cn } from "@/lib/utils";
 
@@ -81,10 +83,10 @@ export default function EquipamientoPage() {
               description="Un taller equipado para fabricar piezas, equipos y estructuras, y una flota para mover equipos y materiales en planta."
             />
           </Reveal>
-          <div className="mt-12 grid gap-5 lg:grid-cols-3">
+          <StaggerGroup className="mt-12 grid gap-5 lg:grid-cols-3">
             {equipmentGroups.map((group, index) => (
-              <Reveal key={group.title} delay={index * 80} className="h-full">
-                <article className="flex h-full flex-col border border-navy-950/10 bg-white p-7 sm:p-8">
+              <StaggerItem key={group.title} className="h-full">
+                <article className="flex h-full flex-col border border-navy-950/10 bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover sm:p-8">
                   <span className="font-mono text-[11px] tracking-[0.18em] text-amber-600">
                     0{index + 1}
                   </span>
@@ -104,9 +106,9 @@ export default function EquipamientoPage() {
                     ))}
                   </ul>
                 </article>
-              </Reveal>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 
@@ -119,9 +121,9 @@ export default function EquipamientoPage() {
               description="Cada imagen corresponde a un frente de trabajo real de nuestro quehacer diario."
             />
           </Reveal>
-          <div className="mt-12 grid gap-4 md:grid-cols-12">
-            {equipmentGallery.map((item, index) => (
-              <Reveal key={item.title} delay={index * 60} className={cn(item.className, "h-full")}>
+          <StaggerGroup className="mt-12 grid gap-4 md:grid-cols-12">
+            {equipmentGallery.map((item) => (
+              <StaggerItem key={item.title} className={cn(item.className, "h-full")}>
                 <div className="group relative h-full min-h-[14rem] overflow-hidden bg-navy-900">
                   <Image
                     src={item.image}
@@ -143,14 +145,14 @@ export default function EquipamientoPage() {
                     </h3>
                   </div>
                 </div>
-              </Reveal>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 
       <section className="relative overflow-hidden bg-navy-950 text-white">
-        <div className="tech-grid absolute inset-0 opacity-60" aria-hidden="true" />
+        <TechGridAnimated className="opacity-60" />
         <div className="container-x section-pad relative">
           <Reveal>
             <SectionHeading
@@ -160,10 +162,10 @@ export default function EquipamientoPage() {
               description="Nuestra operación actual está en San Miguel. La nueva planta de Maipú avanza para ampliar la capacidad de producción."
             />
           </Reveal>
-          <div className="mt-12 grid gap-5 md:grid-cols-2">
+          <StaggerGroup className="mt-12 grid gap-5 md:grid-cols-2">
             {facilities.map((facility, index) => (
-              <Reveal key={facility.name} delay={index * 80} className="h-full">
-                <article className="flex h-full flex-col border border-white/15 bg-navy-950/70 p-7 backdrop-blur-sm sm:p-8">
+              <StaggerItem key={facility.name} className="h-full">
+                <article className="flex h-full flex-col border border-white/15 bg-navy-950/70 p-7 backdrop-blur-sm transition-colors duration-300 hover:border-amber-500/60 sm:p-8">
                   <div className="flex items-center justify-between gap-4">
                     <span className="font-mono text-[11px] tracking-[0.18em] text-steel-500">
                       0{index + 1}
@@ -190,9 +192,9 @@ export default function EquipamientoPage() {
                     </p>
                   ) : null}
                 </article>
-              </Reveal>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 

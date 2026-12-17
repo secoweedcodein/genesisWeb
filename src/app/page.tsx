@@ -1,12 +1,17 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, ShieldCheck } from "lucide-react";
+import { ArrowUpRight, ShieldCheck } from "lucide-react";
 import { CtaBand } from "@/components/cta-band";
+import { StatNumber } from "@/components/count-up";
+import { Hero } from "@/components/hero";
 import { LogoGrid } from "@/components/logo-grid";
+import { ParallaxImage } from "@/components/parallax-image";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 import { ServiceCard } from "@/components/service-card";
+import { StaggerGroup, StaggerItem } from "@/components/stagger-group";
+import { TechGridAnimated } from "@/components/tech-grid-animated";
 import {
   clients,
   processSteps,
@@ -106,83 +111,7 @@ const technologyFeatures = [
 export default function HomePage() {
   return (
     <>
-      <section className="relative isolate overflow-hidden bg-navy-950 text-white">
-        <Image
-          src="/images/hero/hero-main.jpg"
-          alt="Planta industrial con estanques de acero inoxidable"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-center opacity-55"
-        />
-        <div
-          className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/88 to-navy-950/30"
-          aria-hidden="true"
-        />
-        <div
-          className="absolute inset-0 bg-gradient-to-t from-navy-950 via-transparent to-navy-950/45"
-          aria-hidden="true"
-        />
-        <div className="tech-grid absolute inset-0 opacity-50" aria-hidden="true" />
-
-        <div className="container-x relative flex min-h-[calc(100svh-7rem)] flex-col justify-between pb-10 pt-16 sm:pb-14 sm:pt-24 lg:min-h-[43rem]">
-          <div className="max-w-5xl">
-            <p className="eyebrow flex items-center gap-3 text-amber-500">
-              <span className="inline-block h-px w-8 bg-amber-500" aria-hidden="true" />
-              Ingeniería y montaje industrial · Desde 2001
-            </p>
-            <h1 className="display-hero mt-6 text-balance">
-              Montaje industrial
-              <span className="block text-amber-500">que mueve</span>
-              tu operación.
-            </h1>
-            <p className="lead mt-6 max-w-2xl text-steel-300">
-              Eléctrica, mecánica, piping y metalmecánica para plantas que no pueden detenerse.
-              Un solo equipo desde el levantamiento hasta la puesta en marcha.
-            </p>
-            <div className="mt-9 flex flex-wrap gap-3">
-              <Link href="/contacto" className="btn btn-primary">
-                Cotizar proyecto
-                <ArrowUpRight size={16} aria-hidden="true" />
-              </Link>
-              <Link href="/servicios" className="btn btn-outline-light">
-                Conocer áreas
-                <ArrowRight size={16} aria-hidden="true" />
-              </Link>
-            </div>
-          </div>
-
-          <div className="mt-14 grid max-w-4xl gap-6 border-t border-white/15 pt-6 sm:grid-cols-3 lg:mt-12">
-            {stats.map((stat) => (
-              <div key={stat.label} className="flex items-baseline gap-4 sm:block">
-                <p className="font-display text-5xl font-semibold leading-none tracking-tight text-white sm:text-6xl">
-                  {stat.value}
-                </p>
-                <div className="sm:mt-2">
-                  <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-amber-500">
-                    {stat.label}
-                  </p>
-                  <p className="mt-1 text-xs leading-relaxed text-steel-300">{stat.detail}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="pointer-events-none absolute right-8 top-1/2 hidden -translate-y-1/2 flex-col items-end gap-5 text-right xl:flex">
-          <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/50">
-            Áreas especializadas
-          </p>
-          {services.map((service) => (
-            <div key={service.slug} className="flex items-center gap-3">
-              <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/75">
-                {service.shortName}
-              </span>
-              <span className="h-1.5 w-1.5 bg-amber-500" aria-hidden="true" />
-            </div>
-          ))}
-        </div>
-      </section>
+      <Hero />
 
       <section className="section-pad bg-paper">
         <div className="container-x">
@@ -216,12 +145,12 @@ export default function HomePage() {
           <div className="mt-12 grid gap-4 lg:grid-cols-12">
             <Reveal className="lg:col-span-8">
               <div className="relative aspect-[16/10] overflow-hidden bg-navy-900">
-                <Image
+                <ParallaxImage
                   src="/images/about/workshop.jpg"
                   alt="Interior de la bodega y taller de Génesis Montaje Industrial"
-                  fill
                   sizes="(min-width: 1024px) 65vw, 100vw"
-                  className="object-cover"
+                  className="absolute inset-0"
+                  amount={7}
                 />
                 <div
                   className="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-transparent"
@@ -275,18 +204,18 @@ export default function HomePage() {
               link={{ href: "/servicios", label: "Ver todos los servicios" }}
             />
           </Reveal>
-          <div className="mt-12 grid gap-5 lg:grid-cols-2">
-            {services.map((service, index) => (
-              <Reveal key={service.slug} delay={index * 70} className="h-full">
+          <StaggerGroup className="mt-12 grid gap-5 lg:grid-cols-2">
+            {services.map((service) => (
+              <StaggerItem key={service.slug} className="h-full">
                 <ServiceCard service={service} />
-              </Reveal>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 
       <section className="relative overflow-hidden bg-navy-950 text-white">
-        <div className="tech-grid absolute inset-0 opacity-60" aria-hidden="true" />
+        <TechGridAnimated className="opacity-60" />
         <div className="container-x section-pad relative">
           <div className="grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-10">
             <Reveal className="lg:col-span-5">
@@ -307,7 +236,7 @@ export default function HomePage() {
                 <Reveal key={stat.label} delay={index * 80}>
                   <div className="h-full bg-navy-950 p-6 sm:p-8">
                     <p className="font-display text-6xl font-semibold leading-none tracking-tight text-white sm:text-7xl">
-                      {stat.value}
+                      <StatNumber raw={stat.value} />
                     </p>
                     <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.16em] text-amber-500">
                       {stat.label}
@@ -325,20 +254,20 @@ export default function HomePage() {
                 Sectores donde trabajamos
               </p>
             </Reveal>
-            <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-5 lg:gap-5">
-              {sectors.map((sector, index) => (
-                <Reveal key={sector.name} delay={index * 60}>
-                  <div className="border-l border-white/15 pl-4">
-                    <p className="font-display text-xl font-semibold uppercase leading-none tracking-tight text-white">
-                      {sector.name}
-                    </p>
-                    <p className="mt-3 text-sm leading-relaxed text-steel-300">
-                      {sector.description}
-                    </p>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
+          <StaggerGroup className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-5 lg:gap-5">
+            {sectors.map((sector) => (
+              <StaggerItem key={sector.name}>
+                <div className="border-l border-white/15 pl-4">
+                  <p className="font-display text-xl font-semibold uppercase leading-none tracking-tight text-white">
+                    {sector.name}
+                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-steel-300">
+                    {sector.description}
+                  </p>
+                </div>
+              </StaggerItem>
+            ))}
+          </StaggerGroup>
           </div>
         </div>
       </section>
@@ -353,9 +282,9 @@ export default function HomePage() {
               link={{ href: "/proyectos", label: "Explorar capacidades" }}
             />
           </Reveal>
-          <div className="mt-12 grid gap-4 md:grid-cols-12">
-            {capabilityTiles.map((tile, index) => (
-              <Reveal key={tile.title} delay={index * 70} className={tile.className}>
+          <StaggerGroup className="mt-12 grid gap-4 md:grid-cols-12">
+            {capabilityTiles.map((tile) => (
+              <StaggerItem key={tile.title} className={tile.className}>
                 <Link
                   href={tile.href}
                   className="group relative block h-full min-h-[15rem] overflow-hidden bg-navy-900"
@@ -383,21 +312,21 @@ export default function HomePage() {
                     </h3>
                   </div>
                 </Link>
-              </Reveal>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 
       <section className="bg-graphite-900 text-white">
         <div className="grid lg:grid-cols-2">
           <div className="relative min-h-[22rem] lg:min-h-[38rem]">
-            <Image
+            <ParallaxImage
               src="/images/about/pointcloud.jpg"
               alt="Nube de puntos 3D de una planta industrial"
-              fill
               sizes="(min-width: 1024px) 50vw, 100vw"
-              className="object-cover"
+              className="absolute inset-0"
+              amount={8}
             />
             <div
               className="absolute inset-0 bg-gradient-to-t from-graphite-900/70 via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-graphite-900/60"
@@ -421,9 +350,9 @@ export default function HomePage() {
                 diseñar en contexto y llegar a terreno con menos incertidumbre.
               </p>
             </Reveal>
-            <div className="mt-9 grid gap-x-6 gap-y-6 sm:grid-cols-2">
-              {technologyFeatures.map((feature, index) => (
-                <Reveal key={feature.title} delay={index * 60}>
+            <StaggerGroup className="mt-9 grid gap-x-6 gap-y-6 sm:grid-cols-2">
+              {technologyFeatures.map((feature) => (
+                <StaggerItem key={feature.title}>
                   <div className="border-t border-white/15 pt-4">
                     <h3 className="font-display text-xl font-semibold uppercase tracking-tight text-white">
                       {feature.title}
@@ -432,9 +361,9 @@ export default function HomePage() {
                       {feature.description}
                     </p>
                   </div>
-                </Reveal>
+                </StaggerItem>
               ))}
-            </div>
+            </StaggerGroup>
             <Reveal delay={120}>
               <Link
                 href="/servicios/tecnologia-innovacion"
@@ -457,9 +386,9 @@ export default function HomePage() {
               description="Cada proyecto tiene un responsable y una secuencia. Así mantenemos la operación informada y las decisiones técnicas en el lugar correcto."
             />
           </Reveal>
-          <div className="mt-12 grid gap-px border border-navy-950/10 bg-navy-950/10 sm:grid-cols-2 lg:grid-cols-5">
-            {processSteps.map((step, index) => (
-              <Reveal key={step.number} delay={index * 70} className="h-full">
+          <StaggerGroup className="mt-12 grid gap-px border border-navy-950/10 bg-navy-950/10 sm:grid-cols-2 lg:grid-cols-5">
+            {processSteps.map((step) => (
+              <StaggerItem key={step.number} className="h-full">
                 <div className="flex h-full flex-col bg-paper p-6">
                   <p className="font-mono text-[11px] tracking-[0.16em] text-amber-600">
                     {step.number}
@@ -471,9 +400,9 @@ export default function HomePage() {
                     {step.description}
                   </p>
                 </div>
-              </Reveal>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 

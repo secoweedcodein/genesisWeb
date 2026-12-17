@@ -4,6 +4,7 @@ import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 import { ServiceCard } from "@/components/service-card";
+import { StaggerGroup, StaggerItem } from "@/components/stagger-group";
 import { services } from "@/content/services";
 
 export const metadata: Metadata = {
@@ -52,15 +53,15 @@ export default function ServiciosPage() {
       <section className="section-pad bg-paper">
         <div className="container-x">
           <Reveal>
-            <ServiceCard service={featured} featured />
+            <ServiceCard service={featured} featured expandable />
           </Reveal>
-          <div className="mt-5 grid gap-5 lg:grid-cols-3">
-            {rest.map((service, index) => (
-              <Reveal key={service.slug} delay={index * 70} className="h-full">
-                <ServiceCard service={service} />
-              </Reveal>
+          <StaggerGroup className="mt-5 grid gap-5 lg:grid-cols-3">
+            {rest.map((service) => (
+              <StaggerItem key={service.slug} className="h-full">
+                <ServiceCard service={service} expandable />
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 
@@ -73,10 +74,10 @@ export default function ServiciosPage() {
               description="Cada área puede actuar por separado o sumarse a un proyecto integral. La coordinación entre equipos evita interferencias y acelera la ejecución."
             />
           </Reveal>
-          <div className="mt-12 grid gap-5 md:grid-cols-3">
-            {transversalCapabilities.map((item, index) => (
-              <Reveal key={item.number} delay={index * 80} className="h-full">
-                <div className="flex h-full flex-col border border-navy-950/10 bg-paper p-7 sm:p-8">
+          <StaggerGroup className="mt-12 grid gap-5 md:grid-cols-3">
+            {transversalCapabilities.map((item) => (
+              <StaggerItem key={item.number} className="h-full">
+                <div className="flex h-full flex-col border border-navy-950/10 bg-paper p-7 sm:p-8 transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-card-hover">
                   <span className="font-mono text-[11px] uppercase tracking-[0.18em] text-amber-600">
                     {item.number}
                   </span>
@@ -85,9 +86,9 @@ export default function ServiciosPage() {
                     {item.description}
                   </p>
                 </div>
-              </Reveal>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 

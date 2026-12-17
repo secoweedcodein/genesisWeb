@@ -4,14 +4,16 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { CtaBand } from "@/components/cta-band";
 import { PageHero } from "@/components/page-hero";
+import { ProjectShowcase } from "@/components/project-showcase";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
+import { StaggerGroup, StaggerItem } from "@/components/stagger-group";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Proyectos y capacidades",
   description:
-    "Capacidades de montaje industrial, piping, metalmecánica, automatización y escaneo 3D aplicadas en planta. Génesis Montaje Industrial, Santiago.",
+    "Proyectos destacados y capacidades de montaje industrial, piping, metalmecánica, automatización y escaneo 3D aplicadas en planta. Génesis Montaje Industrial, Santiago.",
   alternates: {
     canonical: "/proyectos",
   },
@@ -120,7 +122,7 @@ export default function ProyectosPage() {
       <PageHero
         eyebrow="Proyectos y capacidades"
         title="Experiencia que se ve en planta."
-        description="Más de 1000 proyectos desde 2001. En lugar de fichas cerradas, mostramos los frentes de trabajo que activamos y cómo se combinan según cada operación."
+        description="Más de 1000 proyectos desde 2001. Revisa nuestros proyectos destacados con el alcance real de cada intervención, y los frentes de trabajo que activamos según cada operación."
         image="/images/hero/hero-electrical.jpg"
         imageAlt="Sala eléctrica con tableros de fuerza y control"
       />
@@ -129,19 +131,28 @@ export default function ProyectosPage() {
         <div className="container-x">
           <Reveal>
             <SectionHeading
+              eyebrow="Proyectos destacados"
+              title="Obras reales, alcances reales."
+              description="Selección de proyectos del deck corporativo de Génesis, con cliente, ubicación y alcance declarados. Usa los filtros por tipología y abre cada ficha para el detalle."
+            />
+          </Reveal>
+          <ProjectShowcase />
+        </div>
+      </section>
+
+      <section className="section-pad bg-white">
+        <div className="container-x">
+          <Reveal>
+            <SectionHeading
               eyebrow="Capacidades en terreno"
               title="Así se ve nuestro trabajo."
               description="Piping, equipos, transportadores, control, estructuras y montaje. Cada imagen representa un tipo de solución que podemos adaptar a tu planta."
             />
           </Reveal>
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <StaggerGroup className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {capabilityTiles.map((tile, index) => (
-              <Reveal
-                key={tile.title}
-                delay={index * 50}
-                className={cn("h-full", tile.wide && "sm:col-span-2")}
-              >
-                <article className="group flex h-full flex-col border border-navy-950/10 bg-white">
+              <StaggerItem key={tile.title} className={cn("h-full", tile.wide && "sm:col-span-2")}>
+                <article className="group flex h-full flex-col border border-navy-950/10 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover">
                   <div
                     className={cn(
                       "relative overflow-hidden bg-navy-900",
@@ -181,9 +192,9 @@ export default function ProyectosPage() {
                     </Link>
                   </div>
                 </article>
-              </Reveal>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 
@@ -196,10 +207,10 @@ export default function ProyectosPage() {
               description="El alcance puede partir por un frente puntual y crecer hasta un proyecto integral. Adaptamos el equipo y la planificación a lo que necesita la operación."
             />
           </Reveal>
-          <div className="mt-12 grid gap-5 md:grid-cols-3">
-            {workModes.map((mode, index) => (
-              <Reveal key={mode.number} delay={index * 80} className="h-full">
-                <article className="flex h-full flex-col border border-navy-950/10 bg-paper p-7 sm:p-8">
+          <StaggerGroup className="mt-12 grid gap-5 md:grid-cols-3">
+            {workModes.map((mode) => (
+              <StaggerItem key={mode.number} className="h-full">
+                <article className="flex h-full flex-col border border-navy-950/10 bg-paper p-7 transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-card-hover sm:p-8">
                   <span className="font-mono text-[11px] tracking-[0.18em] text-amber-600">
                     {mode.number}
                   </span>
@@ -208,13 +219,14 @@ export default function ProyectosPage() {
                     {mode.description}
                   </p>
                 </article>
-              </Reveal>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
           <Reveal>
             <p className="mt-8 max-w-3xl border-l-2 border-amber-500 pl-5 text-sm leading-relaxed text-steel-500">
-              Por confidencialidad y porque cada operación es distinta, no publicamos fichas de
-              proyectos. Si necesitas conocer experiencia aplicable a tu proceso, conversemos.
+              Publicamos los proyectos destacados de nuestro deck corporativo. Si necesitas
+              conocer experiencia aplicable a tu proceso, conversemos: revisamos alcances
+              similares y te orientamos.
             </p>
           </Reveal>
         </div>

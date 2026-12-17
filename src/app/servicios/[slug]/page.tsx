@@ -7,6 +7,7 @@ import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 import { ServiceCard } from "@/components/service-card";
+import { StaggerGroup, StaggerItem } from "@/components/stagger-group";
 import { services, servicesBySlug, type Service } from "@/content/services";
 
 type ServicePageProps = {
@@ -139,10 +140,10 @@ export default async function ServicePage({ params }: ServicePageProps) {
               description="Un detalle de los frentes que podemos asumir, ya sea como servicio específico o dentro de un proyecto integral."
             />
           </Reveal>
-          <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <StaggerGroup className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {service.capabilities.map((capability, index) => (
-              <Reveal key={capability.title} delay={index * 70} className="h-full">
-                <article className="flex h-full flex-col border border-navy-950/10 bg-paper p-7 sm:p-8">
+              <StaggerItem key={capability.title} className="h-full">
+                <article className="flex h-full flex-col border border-navy-950/10 bg-paper p-7 transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-card-hover sm:p-8">
                   <span className="font-mono text-[11px] tracking-[0.18em] text-amber-600">
                     {String(index + 1).padStart(2, "0")}
                   </span>
@@ -151,9 +152,9 @@ export default async function ServicePage({ params }: ServicePageProps) {
                     {capability.description}
                   </p>
                 </article>
-              </Reveal>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 
@@ -187,13 +188,13 @@ export default async function ServicePage({ params }: ServicePageProps) {
               link={{ href: "/servicios", label: "Ver todas las áreas" }}
             />
           </Reveal>
-          <div className="mt-10 grid gap-5 lg:grid-cols-3">
-            {otherServices.map((item, index) => (
-              <Reveal key={item.slug} delay={index * 70} className="h-full">
+          <StaggerGroup className="mt-10 grid gap-5 lg:grid-cols-3">
+            {otherServices.map((item) => (
+              <StaggerItem key={item.slug} className="h-full">
                 <ServiceCard service={item} />
-              </Reveal>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
       </section>
 

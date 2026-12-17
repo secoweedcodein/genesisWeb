@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { AlertCircle, CheckCircle2, Loader2, Send } from "lucide-react";
 import { serviceOptions } from "@/content/site";
 import {
@@ -28,6 +29,7 @@ type ApiResponse = {
 export function ContactForm() {
   const [status, setStatus] = useState<FormStatus>({ state: "idle" });
   const [startedAt] = useState(() => Date.now());
+  const reduced = useReducedMotion();
 
   const {
     register,
@@ -262,38 +264,50 @@ export function ContactForm() {
       </div>
 
       <div className="sm:col-span-2" aria-live="polite">
-        {status.state === "success" ? (
-          <div className="flex items-start gap-3 border border-emerald-700/25 bg-emerald-50 p-4 text-sm text-emerald-900">
-            <CheckCircle2 size={18} className="mt-0.5 shrink-0" aria-hidden="true" />
-            <p>{status.message}</p>
-          </div>
-        ) : null}
-        {status.state === "fallback" ? (
-          <div className="flex items-start gap-3 border border-amber-600/40 bg-amber-50 p-4 text-sm text-graphite-900">
-            <AlertCircle size={18} className="mt-0.5 shrink-0 text-amber-600" aria-hidden="true" />
-            <div>
-              <p>{status.message}</p>
-              {status.mailto ? (
-                <a href={status.mailto} className="text-link mt-3 text-navy-950">
-                  Abrir correo para enviar
-                </a>
+        <AnimatePresence mode="wait" initial={false}>
+          {status.state !== "idle" ? (
+            <motion.div
+              key={status.state}
+              initial={reduced ? false : { opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={reduced ? undefined : { opacity: 0, y: -8 }}
+              transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
+            >
+              {status.state === "success" ? (
+                <div className="flex items-start gap-3 border border-emerald-700/25 bg-emerald-50 p-4 text-sm text-emerald-900">
+                  <CheckCircle2 size={18} className="mt-0.5 shrink-0" aria-hidden="true" />
+                  <p>{status.message}</p>
+                </div>
               ) : null}
-            </div>
-          </div>
-        ) : null}
-        {status.state === "error" ? (
-          <div className="flex items-start gap-3 border border-red-600/30 bg-red-50 p-4 text-sm text-graphite-900">
-            <AlertCircle size={18} className="mt-0.5 shrink-0 text-red-600" aria-hidden="true" />
-            <div>
-              <p>{status.message}</p>
-              {status.mailto ? (
-                <a href={status.mailto} className="text-link mt-3 text-navy-950">
-                  Enviar por correo
-                </a>
+              {status.state === "fallback" ? (
+                <div className="flex items-start gap-3 border border-amber-600/40 bg-amber-50 p-4 text-sm text-graphite-900">
+                  <AlertCircle size={18} className="mt-0.5 shrink-0 text-amber-600" aria-hidden="true" />
+                  <div>
+                    <p>{status.message}</p>
+                    {status.mailto ? (
+                      <a href={status.mailto} className="text-link mt-3 text-navy-950">
+                        Abrir correo para enviar
+                      </a>
+                    ) : null}
+                  </div>
+                </div>
               ) : null}
-            </div>
-          </div>
-        ) : null}
+              {status.state === "error" ? (
+                <div className="flex items-start gap-3 border border-red-600/30 bg-red-50 p-4 text-sm text-graphite-900">
+                  <AlertCircle size={18} className="mt-0.5 shrink-0 text-red-600" aria-hidden="true" />
+                  <div>
+                    <p>{status.message}</p>
+                    {status.mailto ? (
+                      <a href={status.mailto} className="text-link mt-3 text-navy-950">
+                        Enviar por correo
+                      </a>
+                    ) : null}
+                  </div>
+                </div>
+              ) : null}
+            </motion.div>
+          ) : null}
+        </AnimatePresence>
       </div>
 
       <div className="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
