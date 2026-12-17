@@ -64,7 +64,7 @@ export function Lightbox({ items, index, onClose, onNext, onPrev }: LightboxProp
             <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-steel-300">
               {String(index + 1).padStart(2, "0")} / {String(items.length).padStart(2, "0")}
             </p>
-            <Dialog.Close className="flex h-10 w-10 items-center justify-center border border-white/20 text-white transition-colors hover:border-amber-500 hover:text-amber-500">
+            <Dialog.Close className="flex h-11 w-11 items-center justify-center border border-white/20 text-white transition-colors hover:border-amber-500 hover:text-amber-500">
               <X size={18} aria-hidden="true" />
               <span className="sr-only">Cerrar</span>
             </Dialog.Close>

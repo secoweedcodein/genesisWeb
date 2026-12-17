@@ -12,6 +12,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { ServiceCard } from "@/components/service-card";
 import { StaggerGroup, StaggerItem } from "@/components/stagger-group";
 import { TechGridAnimated } from "@/components/tech-grid-animated";
+import { cn } from "@/lib/utils";
 import {
   clients,
   processSteps,
@@ -38,7 +39,8 @@ const capabilityTiles = [
     image: "/images/capabilities/piping.jpg",
     alt: "Sistema de bombeo y piping industrial",
     href: "/servicios/mecanica-piping",
-    className: "md:col-span-7 aspect-[16/10]",
+    className: "md:col-span-7",
+    imageClassName: "aspect-[4/3] md:aspect-[16/10]",
   },
   {
     title: "Equipos y estanques",
@@ -46,7 +48,8 @@ const capabilityTiles = [
     image: "/images/capabilities/equipos.jpg",
     alt: "Equipos y estanques de acero inoxidable en taller",
     href: "/servicios/metalmecanica",
-    className: "md:col-span-5 aspect-[16/10] md:aspect-auto md:min-h-[19rem]",
+    className: "md:col-span-5",
+    imageClassName: "aspect-[4/3] md:aspect-auto md:min-h-[19rem]",
   },
   {
     title: "Transportadores",
@@ -54,7 +57,8 @@ const capabilityTiles = [
     image: "/images/capabilities/transportadores.jpg",
     alt: "Transportador industrial de banda",
     href: "/servicios/metalmecanica",
-    className: "md:col-span-4 aspect-[4/3]",
+    className: "md:col-span-4",
+    imageClassName: "aspect-[4/3]",
   },
   {
     title: "Automatización y control",
@@ -62,7 +66,8 @@ const capabilityTiles = [
     image: "/images/capabilities/automatizacion.jpg",
     alt: "Tablero de control y automatización industrial",
     href: "/servicios/electrica",
-    className: "md:col-span-4 aspect-[4/3]",
+    className: "md:col-span-4",
+    imageClassName: "aspect-[4/3]",
   },
   {
     title: "Montaje en planta",
@@ -70,7 +75,8 @@ const capabilityTiles = [
     image: "/images/capabilities/montaje.jpg",
     alt: "Montaje de equipos en planta industrial",
     href: "/servicios/mecanica-piping",
-    className: "md:col-span-4 aspect-[4/3]",
+    className: "md:col-span-4",
+    imageClassName: "aspect-[4/3]",
   },
 ];
 
@@ -284,10 +290,13 @@ export default function HomePage() {
           </Reveal>
           <StaggerGroup className="mt-12 grid gap-4 md:grid-cols-12">
             {capabilityTiles.map((tile) => (
-              <StaggerItem key={tile.title} className={tile.className}>
+              <StaggerItem key={tile.title} className={cn("h-full min-w-0", tile.className)}>
                 <Link
                   href={tile.href}
-                  className="group relative block h-full min-h-[15rem] overflow-hidden bg-navy-900"
+                  className={cn(
+                    "group relative block h-full min-h-[15rem] w-full min-w-0 overflow-hidden bg-navy-900",
+                    tile.imageClassName,
+                  )}
                 >
                   <Image
                     src={tile.image}

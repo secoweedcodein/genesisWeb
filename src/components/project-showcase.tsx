@@ -62,7 +62,7 @@ export function ProjectShowcase() {
               }}
               aria-pressed={selected}
               className={cn(
-                "border px-4 py-2.5 font-mono text-[11px] uppercase tracking-[0.14em] transition-all duration-200",
+                "min-h-11 border px-4 py-2.5 font-mono text-[11px] uppercase tracking-[0.14em] transition-all duration-200",
                 selected
                   ? "border-navy-950 bg-navy-950 text-white"
                   : "border-navy-950/15 bg-white text-steel-500 hover:border-navy-950/40 hover:text-navy-950",
@@ -110,6 +110,9 @@ export function ProjectShowcase() {
                 <span className="pointer-events-none absolute left-4 top-4 border border-white/25 bg-navy-950/70 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.14em] text-white backdrop-blur-sm">
                   {project.category}
                 </span>
+                <span className="pointer-events-none absolute right-4 top-4 border border-white/20 bg-navy-950/75 px-2.5 py-1 font-mono text-[8px] uppercase tracking-[0.12em] text-white/85 backdrop-blur-sm">
+                  Imagen referencial
+                </span>
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 p-4 sm:p-5">
                   {project.client ? (
                     <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-amber-500">
@@ -137,7 +140,7 @@ export function ProjectShowcase() {
                 <button
                   type="button"
                   onClick={() => setOpenIndex(index)}
-                  className="mt-4 inline-flex items-center gap-1.5 self-start font-mono text-[10px] uppercase tracking-[0.14em] text-navy-950 transition-colors hover:text-amber-600"
+                  className="mt-4 inline-flex min-h-11 items-center gap-1.5 self-start font-mono text-[10px] uppercase tracking-[0.14em] text-navy-950 transition-colors hover:text-amber-600"
                 >
                   Ver ficha
                   <ChevronRight size={13} aria-hidden="true" />
@@ -176,7 +179,7 @@ export function ProjectShowcase() {
                   ? `${String(openIndex + 1).padStart(2, "0")} / ${String(visible.length).padStart(2, "0")}`
                   : ""}
               </p>
-              <Dialog.Close className="flex h-10 w-10 items-center justify-center border border-white/20 text-white transition-colors hover:border-amber-500 hover:text-amber-500">
+              <Dialog.Close className="flex h-11 w-11 items-center justify-center border border-white/20 text-white transition-colors hover:border-amber-500 hover:text-amber-500">
                 <X size={18} aria-hidden="true" />
                 <span className="sr-only">Cerrar</span>
               </Dialog.Close>

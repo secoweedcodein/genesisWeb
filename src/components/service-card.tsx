@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, ChevronDown } from "lucide-react";
 import type { Service } from "@/content/services";
 import { ServiceIcon } from "@/components/service-icon";
@@ -20,6 +20,7 @@ export function ServiceCard({
 }) {
   const [open, setOpen] = useState(false);
   const reduced = useReducedMotion();
+  const capabilitiesId = useId();
 
   const capabilitiesList = (
     <ul className="grid gap-3">
@@ -92,9 +93,10 @@ export function ServiceCard({
           <div className="mt-5">
             <button
               type="button"
+              aria-controls={capabilitiesId}
               onClick={() => setOpen((value) => !value)}
               aria-expanded={open}
-              className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.14em] text-steel-500 transition-colors hover:text-amber-600"
+              className="flex min-h-11 items-center gap-2 font-mono text-[10px] uppercase tracking-[0.14em] text-steel-500 transition-colors hover:text-amber-600"
             >
               <ChevronDown
                 size={14}
@@ -103,19 +105,19 @@ export function ServiceCard({
               />
               {service.capabilities.length} capacidades
             </button>
-            <AnimatePresence initial={false}>
-              {open ? (
-                <motion.div
-                  initial={reduced ? false : { height: 0, opacity: 0 }}
-                  animate={{ height: "auto", opacity: 1 }}
-                  exit={reduced ? undefined : { height: 0, opacity: 0 }}
-                  transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
-                  className="overflow-hidden"
-                >
-                  <div className="pt-4">{capabilitiesList}</div>
-                </motion.div>
-              ) : null}
-            </AnimatePresence>
+            <motion.div
+              id={capabilitiesId}
+              aria-hidden={!open}
+              initial={false}
+              animate={{ height: open ? "auto" : 0, opacity: open ? 1 : 0 }}
+              transition={{
+                duration: reduced ? 0 : 0.32,
+                ease: [0.22, 1, 0.36, 1],
+              }}
+              className="overflow-hidden"
+            >
+              <div className="pt-4">{capabilitiesList}</div>
+            </motion.div>
           </div>
         ) : null}
 

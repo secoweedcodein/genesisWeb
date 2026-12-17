@@ -109,7 +109,7 @@ export function SiteHeader() {
             <Dialog.Trigger asChild>
               <button
                 type="button"
-                className="inline-flex h-10 w-10 items-center justify-center border border-white/20 text-white transition-colors hover:border-amber-500 hover:text-amber-500 lg:hidden"
+                className="inline-flex h-11 w-11 items-center justify-center border border-white/20 text-white transition-colors hover:border-amber-500 hover:text-amber-500 lg:hidden"
                 aria-label="Abrir menú de navegación"
               >
                 <Menu size={20} aria-hidden="true" />
@@ -126,7 +126,7 @@ export function SiteHeader() {
                   <Dialog.Close asChild>
                     <button
                       type="button"
-                      className="inline-flex h-9 w-9 items-center justify-center border border-white/20 text-white transition-colors hover:border-amber-500 hover:text-amber-500"
+                      className="inline-flex h-11 w-11 items-center justify-center border border-white/20 text-white transition-colors hover:border-amber-500 hover:text-amber-500"
                       aria-label="Cerrar menú"
                     >
                       <X size={18} aria-hidden="true" />

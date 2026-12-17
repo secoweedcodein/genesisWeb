@@ -56,7 +56,7 @@ export const projects: Project[] = [
   },
   {
     slug: "soda-caustica",
-    title: "Nueva Planta de Soda Caústica",
+    title: "Nueva Planta de Soda Cáustica",
     scope: [
       "Montaje mecánico y equipos",
       "Piping fluidos",
