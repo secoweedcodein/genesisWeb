@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { clients, officialPartners, partnerBrands, siteConfig } from "./site";
+import {
+  additionalClients,
+  clients,
+  officialPartners,
+  partnerBrands,
+  siteConfig,
+} from "./site";
 import { services } from "./services";
 
 describe("contenido del sitio", () => {
@@ -33,7 +39,13 @@ describe("contenido del sitio", () => {
       "Schmersal",
     ]);
     expect(partnerBrands.length).toBeGreaterThanOrEqual(8);
-    for (const item of [...clients, ...officialPartners, ...partnerBrands]) {
+    expect(additionalClients.map((client) => client.name)).toContain("Coca-Cola Andina");
+    expect(additionalClients.map((client) => client.name)).toContain("Laboratorios Grünenthal");
+    expect(additionalClients.map((client) => client.name)).toContain("Xolertic Group");
+    const allClients = [...clients, ...additionalClients];
+    expect(new Set(allClients.map((client) => client.name)).size).toBe(allClients.length);
+    expect(new Set(allClients.map((client) => client.logo)).size).toBe(allClients.length);
+    for (const item of [...clients, ...additionalClients, ...officialPartners, ...partnerBrands]) {
       expect(item.logo.startsWith("/images/")).toBe(true);
     }
   });

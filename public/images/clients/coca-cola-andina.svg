@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-labelledby="title">
+  <title id="title">Coca-Cola Andina</title>
+  <rect width="360" height="120" fill="#fff"/>
+  <text x="180" y="58" fill="#e41f26" font-family="Georgia, serif" font-size="46" font-style="italic" font-weight="700" text-anchor="middle">Coca-Cola</text>
+  <text x="180" y="91" fill="#555" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="7" text-anchor="middle">ANDINA</text>
+</svg>

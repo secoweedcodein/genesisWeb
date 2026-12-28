@@ -84,14 +84,15 @@ export const clients: Client[] = [
   { name: "Heat and Control", logo: "/images/clients/heat-control.png" },
 ];
 
-export const additionalClients = [
-  "PepsiCo Evercrisp",
-  "Coca-Cola Andina",
-  "Corporación Tres Montes",
-  "Laboratorio Maver",
-  "CSI Palletising",
-  "Radar Process",
-] as const;
+export const additionalClients: Client[] = [
+  { name: "Coca-Cola Andina", logo: "/images/clients/coca-cola-andina.svg" },
+  { name: "Corporación Tres Montes", logo: "/images/clients/tres-montes.svg" },
+  { name: "Laboratorio Maver", logo: "/images/clients/laboratorio-maver.svg" },
+  { name: "CSI Palletising", logo: "/images/clients/csi-palletising.svg" },
+  { name: "Radar Process", logo: "/images/clients/radar-process.svg" },
+  { name: "Laboratorios Grünenthal", logo: "/images/clients/grunenthal.svg" },
+  { name: "Xolertic Group", logo: "/images/clients/xolertic-group.svg" },
+];
 
 export type Partner = {
   name: string;
@@ -122,15 +123,13 @@ export const partnerBrands: Partner[] = [
   { name: "SEW-EURODRIVE", logo: "/images/partners/sew.png", role: "Partner tecnológico" },
   { name: "Intralox", logo: "/images/partners/intralox.png", role: "Partner tecnológico" },
   { name: "Siemens", logo: "/images/partners/siemens.png", role: "Partner tecnológico" },
-  { name: "Heat and Control", logo: "/images/partners/heat-control.png", role: "Partner tecnológico" },
   { name: "Tero Aceros", logo: "/images/partners/tero.png", role: "Partner tecnológico" },
   { name: "Schultz", logo: "/images/partners/schultz.png", role: "Partner tecnológico" },
   { name: "Sodiac", logo: "/images/partners/sodiac.png", role: "Partner tecnológico" },
   { name: "Provaltec", logo: "/images/partners/provaltec.png", role: "Partner tecnológico" },
   { name: "EGA Flow Chile", logo: "/images/partners/egaflow.png", role: "Partner tecnológico" },
+  { name: "Acerinox", logo: "/images/partners/acerinox.svg", role: "Partner tecnológico" },
 ];
-
-export const additionalPartners = ["Acerinox"] as const;
 
 export const processSteps = [
   {

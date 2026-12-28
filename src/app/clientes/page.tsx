@@ -7,7 +7,6 @@ import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 import {
   additionalClients,
-  additionalPartners,
   clients,
   officialPartners,
   partnerBrands,
@@ -51,15 +50,8 @@ export default function ClientesPage() {
               <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-steel-500">
                 También hemos trabajado con
               </p>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {[...additionalClients, "Schmersal"].map((name) => (
-                  <span
-                    key={name}
-                    className="border border-navy-950/15 bg-white px-3 py-2 text-xs font-medium text-graphite-700"
-                  >
-                    {name}
-                  </span>
-                ))}
+              <div className="mt-4">
+                <LogoGrid items={additionalClients} />
               </div>
             </div>
           </Reveal>
@@ -124,8 +116,8 @@ export default function ClientesPage() {
             </Reveal>
             <Reveal>
               <p className="mt-6 text-sm text-steel-500">
-                Además, trabajamos con {additionalPartners.join(", ")} y otros proveedores
-                especializados según los requerimientos de cada proyecto.
+                Trabajamos con fabricantes y proveedores especializados según los requerimientos
+                de cada proyecto.
               </p>
             </Reveal>
           </div>

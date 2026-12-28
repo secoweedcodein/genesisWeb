@@ -36,8 +36,8 @@ const capabilityTiles = [
   {
     title: "Piping de proceso",
     tag: "Mecánica y piping",
-    image: "/images/capabilities/piping.jpg",
-    alt: "Sistema de bombeo y piping industrial",
+    image: "/images/projects/recent/IMG-20261227-WA0049.jpg",
+    alt: "Skid de proceso con piping inoxidable, válvulas y equipos",
     href: "/servicios/mecanica-piping",
     className: "md:col-span-7",
     imageClassName: "aspect-[4/3] md:aspect-[16/10]",
@@ -45,8 +45,8 @@ const capabilityTiles = [
   {
     title: "Equipos y estanques",
     tag: "Metalmecánica",
-    image: "/images/capabilities/equipos.jpg",
-    alt: "Equipos y estanques de acero inoxidable en taller",
+    image: "/images/projects/recent/IMG-20261227-WA0051.jpg",
+    alt: "Equipo técnico trasladando un estanque industrial",
     href: "/servicios/metalmecanica",
     className: "md:col-span-5",
     imageClassName: "aspect-[4/3] md:aspect-auto md:min-h-[19rem]",
@@ -54,8 +54,8 @@ const capabilityTiles = [
   {
     title: "Transportadores",
     tag: "Líneas de producción",
-    image: "/images/capabilities/transportadores.jpg",
-    alt: "Transportador industrial de banda",
+    image: "/images/projects/recent/IMG-20261227-WA0050.jpg",
+    alt: "Línea transportadora en una planta de producción de alimentos",
     href: "/servicios/metalmecanica",
     className: "md:col-span-4",
     imageClassName: "aspect-[4/3]",
@@ -63,8 +63,8 @@ const capabilityTiles = [
   {
     title: "Automatización y control",
     tag: "Eléctrica",
-    image: "/images/capabilities/automatizacion.jpg",
-    alt: "Tablero de control y automatización industrial",
+    image: "/images/projects/recent/IMG-20261227-WA0059.jpg",
+    alt: "Gabinete de control de nivel fabricado para una instalación industrial",
     href: "/servicios/electrica",
     className: "md:col-span-4",
     imageClassName: "aspect-[4/3]",
@@ -72,8 +72,8 @@ const capabilityTiles = [
   {
     title: "Montaje en planta",
     tag: "Ejecución en terreno",
-    image: "/images/capabilities/montaje.jpg",
-    alt: "Montaje de equipos en planta industrial",
+    image: "/images/projects/recent/IMG-20261227-WA0052.jpg",
+    alt: "Traslado de un estanque industrial con equipos de izaje",
     href: "/servicios/mecanica-piping",
     className: "md:col-span-4",
     imageClassName: "aspect-[4/3]",
@@ -152,8 +152,8 @@ export default function HomePage() {
             <Reveal className="lg:col-span-8">
               <div className="relative aspect-[16/10] overflow-hidden bg-navy-900">
                 <ParallaxImage
-                  src="/images/about/workshop.jpg"
-                  alt="Interior de la bodega y taller de Génesis Montaje Industrial"
+                  src="/images/projects/recent/IMG-20261227-WA0053.jpg"
+                  alt="Fabricación de estructuras metálicas en taller"
                   sizes="(min-width: 1024px) 65vw, 100vw"
                   className="absolute inset-0"
                   amount={7}
@@ -435,7 +435,7 @@ export default function HomePage() {
           <Reveal>
             <p className="mt-6 text-sm text-steel-500">
               Además, hemos trabajado con Coca-Cola Andina, Corporación Tres Montes, Laboratorio
-              Maver, CSI Palletising y Radar Process, entre otros.
+              Maver, CSI Palletising, Radar Process, Laboratorios Grünenthal y Xolertic Group.
             </p>
           </Reveal>
         </div>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-labelledby="title">
+  <title id="title">Laboratorio Maver</title>
+  <rect width="360" height="120" fill="#fff"/>
+  <text x="180" y="65" fill="#133c77" font-family="Arial, sans-serif" font-size="49" font-weight="800" letter-spacing="3" text-anchor="middle">MAVER</text>
+  <text x="180" y="91" fill="#60748f" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="4" text-anchor="middle">LABORATORIO</text>
+</svg>

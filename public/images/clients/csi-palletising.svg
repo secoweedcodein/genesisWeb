@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-labelledby="title">
+  <title id="title">CSI Palletising</title>
+  <rect width="360" height="120" fill="#fff"/>
+  <path d="M37 37h34v34H37zM75 37h34v34H75zM37 75h34v12H37zM75 75h34v12H75z" fill="#165b87"/>
+  <text x="132" y="62" fill="#174c70" font-family="Arial, sans-serif" font-size="39" font-weight="800" letter-spacing="1">CSI</text>
+  <text x="132" y="88" fill="#5b6b78" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">PALLETISING</text>
+</svg>

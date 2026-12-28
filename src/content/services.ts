@@ -39,8 +39,8 @@ export const services: Service[] = [
       "El área eléctrica de Génesis Montaje Industrial integra ingeniería, montaje y asistencia técnica para sistemas eléctricos y de control. Participamos desde la definición del alcance hasta la puesta en marcha, coordinando potencia, instrumentación y redes industriales.",
       "Trabajamos con tableros de fuerza, control y potencia, canalizaciones, tendido de cables y conexionado de motores, además de programación PLC, HMI y SCADA. El objetivo es simple: instalaciones seguras, ordenadas y preparadas para operar.",
     ],
-    image: "/images/services/electrica.jpg",
-    imageAlt: "Tableros eléctricos de fuerza y control en sala eléctrica",
+    image: "/images/projects/recent/IMG-20261227-WA0060.jpg",
+    imageAlt: "Interior de un gabinete de control e instrumentación",
     capabilities: [
       {
         title: "Proyectos eléctricos",
@@ -101,8 +101,8 @@ export const services: Service[] = [
       "Realizamos proyectos mecánicos y montajes industriales que combinan ingeniería, equipos y piping. Desde la factibilidad hasta la instalación, trabajamos con maquinaria, transportadores, envasadoras y líneas de producción.",
       "Nuestro alcance incluye piping de proceso en distintos materiales y servicios, con foco en la calidad de las uniones, la trazabilidad de la instalación y la coordinación con la operación existente.",
     ],
-    image: "/images/services/mecanica-piping.jpg",
-    imageAlt: "Piping industrial de proceso con válvulas y equipos en planta",
+    image: "/images/projects/recent/IMG-20261227-WA0049.jpg",
+    imageAlt: "Skid de proceso con piping inoxidable, válvulas y equipos",
     capabilities: [
       {
         title: "Proyectos mecánicos",
@@ -158,8 +158,8 @@ export const services: Service[] = [
       "El área metalmecánica de Génesis Montaje Industrial diseña y fabrica soluciones que se adaptan a la planta y al proceso. Combinamos capacidad de taller con experiencia de montaje, lo que permite resolver desde una pieza hasta un equipo completo.",
       "Fabricamos transportadores, estanques y tolvas de acero inoxidable, estructuras metálicas y componentes a medida. El corte, plegado, mecanizado y soldadura se realizan con equipamiento propio y control de terminación.",
     ],
-    image: "/images/services/metalmecanica.jpg",
-    imageAlt: "Estanques de acero inoxidable fabricados para la industria",
+    image: "/images/projects/recent/IMG-20261227-WA0055.jpg",
+    imageAlt: "Estructura de acero inoxidable fabricada en taller",
     capabilities: [
       {
         title: "Fabricación de transportadores",

@@ -28,8 +28,8 @@ export default function NosotrosPage() {
         eyebrow="Quiénes somos"
         title="Ingeniería y montaje desde 2001."
         description="Una empresa chilena que creció resolviendo en planta, con un equipo multidisciplinario y experiencia nacional e internacional."
-        image="/images/about/turbine.jpg"
-        imageAlt="Rotor de turbina en trabajos de montaje industrial"
+        image="/images/projects/recent/IMG-20261227-WA0051.jpg"
+        imageAlt="Equipo técnico coordinando el traslado de un estanque industrial"
       />
 
       <section className="section-pad bg-paper">
@@ -68,8 +68,8 @@ export default function NosotrosPage() {
             <Reveal className="md:col-span-7">
               <div className="relative aspect-[16/10] overflow-hidden bg-navy-900">
                 <ParallaxImage
-                  src="/images/about/plant.jpg"
-                  alt="Interior de planta industrial con estructura y equipos"
+                  src="/images/projects/recent/IMG-20261227-WA0050.jpg"
+                  alt="Línea de producción de alimentos con equipos y transportadores"
                   sizes="(min-width: 768px) 58vw, 100vw"
                   className="absolute inset-0"
                   amount={7}
@@ -87,8 +87,8 @@ export default function NosotrosPage() {
               <Reveal delay={80}>
                 <div className="relative aspect-[16/9] overflow-hidden bg-navy-900">
                   <ParallaxImage
-                    src="/images/about/piping.jpg"
-                    alt="Montaje de piping industrial en planta"
+                    src="/images/projects/recent/IMG-20261227-WA0047.jpg"
+                    alt="Montaje de tuberías inoxidables y válvulas en planta"
                     sizes="(min-width: 768px) 38vw, 100vw"
                     className="absolute inset-0"
                     amount={5}

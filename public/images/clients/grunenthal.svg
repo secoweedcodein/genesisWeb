@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-labelledby="title">
+  <title id="title">Laboratorios Grünenthal</title>
+  <rect width="360" height="120" fill="#fff"/>
+  <path d="M43 69c13-23 27-34 46-38-2 19-13 34-34 46 15 0 28-5 41-15-9 24-32 37-57 32-8-7-7-16 4-25Z" fill="#79a842"/>
+  <text x="105" y="63" fill="#214a70" font-family="Arial, sans-serif" font-size="29" font-weight="700" letter-spacing=".5">Grünenthal</text>
+  <text x="108" y="88" fill="#647487" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3">LABORATORIOS</text>
+</svg>

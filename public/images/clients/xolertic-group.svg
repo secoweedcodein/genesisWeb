@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" role="img" aria-labelledby="title">
+  <title id="title">Xolertic Group</title>
+  <rect width="360" height="120" fill="#fff"/>
+  <path d="m43 60 17-28 17 28-17 28zM75 60l17-28 17 28-17 28z" fill="#df8b36"/>
+  <text x="120" y="63" fill="#263951" font-family="Arial, sans-serif" font-size="31" font-weight="800" letter-spacing=".5">XOLERTIC</text>
+  <text x="122" y="88" fill="#778392" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="4">GROUP</text>
+</svg>
