@@ -18,7 +18,7 @@ export const siteConfig = {
     country: "Chile",
     full: "Av. Departamental 637, San Miguel, Santiago, Chile",
   },
-  schedule: "Lunes a viernes, 08:00 a 18:00 hrs.",
+  schedule: "luenes y martes de 08:00 a 18:00 hrs. / miércoles a viernes de 08:00 a 17:00 hrs.",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Av.+Departamental+637%2C+San+Miguel%2C+Santiago%2C+Chile",
 } as const;
@@ -41,7 +41,7 @@ export const sectors = [
   {
     name: "Alimentos y bebidas",
     description:
-      "Líneas de proceso, envasado, transporte de materiales y montaje en plantas con altos estándares de higiene.",
+      "Líneas de proceso, envasado, transporte de materiales y montajes industriales con altos estándares de higiene.",
   },
   {
     name: "Farmacéutico y laboratorios",
@@ -143,7 +143,7 @@ export const processSteps = [
     number: "02",
     title: "Levantamiento e ingeniería",
     description:
-      "Revisamos la instalación existente, generamos planos y especificaciones y, cuando aporta valor, incorporamos escaneo 3D y nube de puntos.",
+      "Revisamos la instalación existente, generamos planos y tecnicas, cuando aporta valor, incorporamos escaneo 3D y nube de puntos.",
   },
   {
     number: "03",
@@ -161,7 +161,7 @@ export const processSteps = [
     number: "05",
     title: "Entrega y continuidad",
     description:
-      "Verificamos la instalación, acompañamos la puesta en marcha y quedamos disponibles para asistencia técnica y mejoras posteriores.",
+      "Verificamos la instalación, acompañamos la puesta en marcha y activamos nuestra post venta para asistencia técnica y mejoras posteriores.",
   },
 ] as const;
 
@@ -283,7 +283,7 @@ export const equipmentGroups = [
       "Camionetas de logística (6 unidades)",
       "Camión 5 toneladas",
       "Tanquetas para arrastre de equipos",
-      "Gatas de 5 toneladas",
+      "Gatas de 5 a 20 toneladas",
     ],
   },
 ] as const;

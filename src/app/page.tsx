@@ -138,8 +138,8 @@ export default function HomePage() {
                 modernización de sistemas de automatización.
               </p>
               <p className="mt-4 text-base leading-relaxed text-steel-500">
-                Combinamos capacidad de taller, ingeniería y experiencia en terreno para resolver
-                proyectos completos sin perder de vista la operación del cliente.
+                Combinamos capacidad de fabricacion, ingeniería y experiencia en terreno para resolver
+                proyectos integrales sin perder de vista la operación del cliente.
               </p>
               <Link href="/nosotros" className="text-link mt-7 text-navy-950">
                 Conocer la empresa
@@ -177,7 +177,7 @@ export default function HomePage() {
                 <div>
                   <p className="eyebrow text-amber-500">En terreno</p>
                   <p className="mt-4 font-display text-3xl font-semibold uppercase leading-none tracking-tight sm:text-4xl">
-                    Del levantamiento a la puesta en marcha.
+                    desde la ingenieria basica a la puesta en marcha.
                   </p>
                 </div>
                 <ul className="mt-9 grid gap-3 border-t border-white/15 pt-6 text-sm text-steel-300">
@@ -187,11 +187,15 @@ export default function HomePage() {
                   </li>
                   <li className="flex items-baseline gap-3">
                     <span className="font-mono text-[10px] text-amber-500">02</span>
-                    Montaje eléctrico, mecánico y piping
+                    Montaje eléctrico, mecánico y piping de servicios
                   </li>
                   <li className="flex items-baseline gap-3">
                     <span className="font-mono text-[10px] text-amber-500">03</span>
-                    Fabricación propia y seguridad de máquinas
+                    Fabricación de equipos y seguridad de máquinas
+                  </li>
+                  <li className="flex items-baseline gap-3">
+                    <span className="font-mono text-[10px] text-amber-500">04</span>
+                    implementación de seguridad y maquinas
                   </li>
                 </ul>
               </div>
@@ -206,7 +210,7 @@ export default function HomePage() {
             <SectionHeading
               eyebrow="Áreas de servicio"
               title="Cuatro disciplinas, una misma responsabilidad."
-              description="Integramos potencia, procesos mecánicos, fabricación propia y herramientas digitales para que cada intervención se planifique y ejecute con una mirada completa."
+              description="Integramos potencia, procesos mecánicos, Fabricacion de equipos, e implementación de herramientas digitales para que cada intervención se planifique y ejecute con una mirada completa."
               link={{ href: "/servicios", label: "Ver todos los servicios" }}
             />
           </Reveal>

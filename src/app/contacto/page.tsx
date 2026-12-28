@@ -21,7 +21,7 @@ export default function ContactoPage() {
       <PageHero
         eyebrow="Contacto"
         title="Cuéntanos qué necesitas resolver."
-        description="Estamos en San Miguel, Santiago. Escríbenos, llámanos o envía el formulario con los antecedentes de tu proyecto."
+        description="Nos ubicamos en la comuna de San Miguel, Santiago. Escríbenos, llámanos o envía el formulario con los antecedentes de tu proyecto."
         image="/images/hero/hero-piping.jpg"
         imageAlt="Piping industrial en planta"
       />

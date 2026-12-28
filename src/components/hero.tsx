@@ -87,8 +87,7 @@ export function Hero() {
           </h1>
           <Rise delay={0.62}>
             <p className="lead mt-6 max-w-2xl text-steel-300">
-              Eléctrica, mecánica, piping y metalmecánica para plantas que no pueden detenerse.
-              Un solo equipo desde el levantamiento hasta la puesta en marcha.
+              Eléctrica, mecánica, piping y metalmecánica para industrias que no pueden detenerse. Un solo equipo desde el levantamiento hasta la puesta en marcha.
             </p>
           </Rise>
           <Rise delay={0.78}>

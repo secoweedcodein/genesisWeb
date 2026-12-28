@@ -208,7 +208,7 @@ export const services: Service[] = [
     shortName: "Tecnología e innovación",
     kicker: "Escaneo 3D, automatización y seguridad",
     summary:
-      "Levantamiento 3D, nubes de puntos, automatización industrial y seguridad de máquinas para intervenir con más certeza.",
+      "Servicio de escáner 3D, nubes de puntos, automatización industrial y seguridad de máquinas para visualizar tu fábrica antes de intervenirla .",
     heroTitle: "Ver la planta antes de intervenirla.",
     intro: [
       "Incorporamos herramientas digitales para levantamientos, ingeniería y ejecución de proyectos. El escaneo 3D y las nubes de puntos permiten registrar la condición real de una instalación y diseñar en contexto antes de llegar a terreno.",

@@ -80,7 +80,7 @@ export default function EquipamientoPage() {
             <SectionHeading
               eyebrow="Equipamiento"
               title="Maquinaria propia, control propio."
-              description="Un taller equipado para fabricar piezas, equipos y estructuras, y una flota para mover equipos y materiales en planta."
+              description="Un taller equipado para fabricar piezas, equipos, estructuras y una flota para mover equipos y materiales hacia tu destino."
             />
           </Reveal>
           <StaggerGroup className="mt-12 grid gap-5 lg:grid-cols-3">
@@ -159,7 +159,7 @@ export default function EquipamientoPage() {
               tone="dark"
               eyebrow="Instalaciones"
               title="Dos locaciones, una misma operación."
-              description="Nuestra operación actual está en San Miguel. La nueva planta de Maipú avanza para ampliar la capacidad de producción."
+              description="Nuestra operación actual está en la comuna de San Miguel. nuestra nueva planta productiva se emplaza en la comuna de Maipú para ampliar la capacidad de producción."
             />
           </Reveal>
           <StaggerGroup className="mt-12 grid gap-5 md:grid-cols-2">

@@ -58,7 +58,7 @@ export default function NosotrosPage() {
                 Nuestro compromiso con la calidad, la innovación y la seguridad nos ha permitido
                 posicionarnos como referente en soluciones industriales integrales. Contamos con un
                 equipo multidisciplinario y experiencia nacional e internacional para entregar valor
-                a largo plazo a clientes, colaboradores y socios estratégicos, bajo un enfoque
+                a largo plazo para nuetros clientes, colaboradores y socios estratégicos, bajo un enfoque
                 responsable con la salud ocupacional y el medio ambiente.
               </p>
             </Reveal>
@@ -130,7 +130,7 @@ export default function NosotrosPage() {
             </h2>
             <p className="lead mt-6 max-w-xl text-steel-300">
               Buscamos posicionarnos como líderes en montaje industrial, con reconocimiento y
-              valoración nacional e internacional. Nos comprometemos a estar a la vanguardia de las
+              valoración nacional e internacional. nuestro compromiso a estar a la vanguardia de las
               nuevas tecnologías, generando innovación para satisfacer las demandas de nuestros
               clientes y crear valor a largo plazo para la empresa, los colaboradores y fundadores.
             </p>
@@ -146,7 +146,7 @@ export default function NosotrosPage() {
             <p className="lead mt-6 max-w-xl text-steel-300">
               Queremos ser reconocidos como líderes en montaje industrial tanto a nivel nacional
               como internacional, impulsando la innovación para satisfacer las necesidades de
-              nuestros clientes de manera eficaz y eficiente, y generando valor sostenible para
+              nuestros clientes de manera eficaz, eficiente, y generar valor sostenible para
               todos nuestros grupos de interés.
             </p>
           </Reveal>
